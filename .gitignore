@@ -1,0 +1,17 @@
+# Build outputs
+build/
+dist/
+!dist/PomodoroTimer.exe
+*.spec.bak
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
