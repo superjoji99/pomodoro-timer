@@ -1,6 +1,7 @@
 # Build outputs
 build/
 dist/
+!dist/PomodoroTimer.exe
 *.spec.bak
 
 # Python
